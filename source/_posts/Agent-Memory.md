@@ -1,8 +1,10 @@
 ---
 title: Agent Memory
 date: 2026-11-24 12:08:00
-categories: [技术]
-tags: [agent]
+categories: 
+  - 技术
+tags: 
+  - agent
 ---
 ## 参考
 
